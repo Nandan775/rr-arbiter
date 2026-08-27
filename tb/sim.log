@@ -1,0 +1,10 @@
+=== Phase A: randomized independent requests (500 cycles) ===
+=== Phase B: saturation round-robin check (50 rounds) ===
+=== Phase C: hold-until-granted workload (40 grants/master) ===
+  master 0: grants=40 max_wait=4
+  master 1: grants=40 max_wait=3
+  master 2: grants=40 max_wait=3
+  master 3: grants=40 max_wait=3
+Errors: 0
+TEST PASSED
+tb_rr_arbiter.sv:186: $finish called at 9665000 (1ps)

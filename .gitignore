@@ -1,0 +1,7 @@
+runs/
+*.vcd
+*.vvp
+*.out
+__pycache__/
+*.pyc
+.openlane-venv/
